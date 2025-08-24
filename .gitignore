@@ -1,0 +1,81 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj.user
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Tt]est[Rr]esults/
+*.VisualState.xml
+
+# Rider/JetBrains
+.idea/
+*.sln.iml
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+# Exclude package binaries but keep build and config
+**/packages/*/
+!**/packages/build/
+!**/packages/repositories.config
+
+# .NET
+project.lock.json
+project.fragment.lock.json
+artifacts/
+AppPackages/
+BundleArtifacts/
+_Packages/
+.nuget/
+*.nuget.props
+*.nuget.targets
+
+# Others
+*.cache
+*.log
+*.dmp
+*.pdb
+*.obj
+
+# ASP.NET
+tools/
+wwwroot/lib/
+
+# Publish
+.publish/
+**/Properties/PublishProfiles/*.pubxml
+**/Properties/PublishProfiles/*.pubxml.user
+
+# Secrets
+secrets.json
+appsettings.Development.json.user
+appsettings.*.local.json
+appsettings.local.json
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.swp
+*.tmp
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# TFS
+$tf/
+
+# Azure
+.csx/
+*.azurepubxml
+
